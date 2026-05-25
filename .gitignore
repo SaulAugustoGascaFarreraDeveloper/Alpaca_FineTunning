@@ -1,0 +1,77 @@
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.env/
+torch311/
+*.venv
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model weights & checkpoints (too large for GitHub) ────────
+# LoRA adapters — commit only if intentional
+lora_model/
+final_model/
+final_model_4bit/
+
+# Training checkpoints
+outputs/
+runs/
+
+# HuggingFace cache (downloaded base models)
+~/.cache/huggingface/
+.cache/
+
+# Raw model files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.npz
+*.onnx
+
+# ── Dataset files (can be large) ──────────────────────────────
+data/
+*.jsonl
+*.parquet
+*.arrow
+
+# Keep small custom datasets if needed:
+# !data/my_small_dataset.jsonl
+
+# ── Logs & training artifacts ─────────────────────────────────
+logs/
+wandb/
+mlruns/
+*.log
+trainer_state.json
+training_args.bin
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Environment variables (never commit secrets) ──────────────
+.env
+.env.local
+*.env
+
+# ── Misc ──────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
